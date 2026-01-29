@@ -1,0 +1,16 @@
+.main {
+  height: 100vh;              /* Full viewport height */
+  width: 100vw;
+  display: flex;
+  justify-content: center;   /* Horizontal center */
+  align-items: center;       /* Vertical center */
+  background: #f2f2f2;
+}
+
+.outer {
+  padding: 40px 60px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
