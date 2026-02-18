@@ -1,0 +1,214 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "India",
+      "states": [
+        {
+          "id": 101,
+          "name": "Haryana",
+          "cities": [
+            {
+              "id": 1001,
+              "name": "Gurgaon"
+            },
+            {
+              "id": 1002,
+              "name": "Faridabad"
+            },
+            {
+              "id": 1003,
+              "name": "Panipat"
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "name": "Karnataka",
+          "cities": [
+            {
+              "id": 1004,
+              "name": "Bangalore"
+            },
+            {
+              "id": 1005,
+              "name": "Mysore"
+            },
+            {
+              "id": 1006,
+              "name": "Mangalore"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "United States",
+      "states": [
+        {
+          "id": 201,
+          "name": "California",
+          "cities": [
+            {
+              "id": 2001,
+              "name": "Los Angeles"
+            },
+            {
+              "id": 2002,
+              "name": "San Francisco"
+            },
+            {
+              "id": 2003,
+              "name": "San Diego"
+            }
+          ]
+        },
+        {
+          "id": 202,
+          "name": "Texas",
+          "cities": [
+            {
+              "id": 2004,
+              "name": "Austin"
+            },
+            {
+              "id": 2005,
+              "name": "Dallas"
+            },
+            {
+              "id": 2006,
+              "name": "Houston"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Canada",
+      "states": [
+        {
+          "id": 301,
+          "name": "Ontario",
+          "cities": [
+            {
+              "id": 3001,
+              "name": "Toronto"
+            },
+            {
+              "id": 3002,
+              "name": "Ottawa"
+            },
+            {
+              "id": 3003,
+              "name": "Hamilton"
+            }
+          ]
+        },
+        {
+          "id": 302,
+          "name": "British Columbia",
+          "cities": [
+            {
+              "id": 3004,
+              "name": "Vancouver"
+            },
+            {
+              "id": 3005,
+              "name": "Victoria"
+            },
+            {
+              "id": 3006,
+              "name": "Kelowna"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Australia",
+      "states": [
+        {
+          "id": 401,
+          "name": "New South Wales",
+          "cities": [
+            {
+              "id": 4001,
+              "name": "Sydney"
+            },
+            {
+              "id": 4002,
+              "name": "Newcastle"
+            },
+            {
+              "id": 4003,
+              "name": "Wollongong"
+            }
+          ]
+        },
+        {
+          "id": 402,
+          "name": "Victoria",
+          "cities": [
+            {
+              "id": 4004,
+              "name": "Melbourne"
+            },
+            {
+              "id": 4005,
+              "name": "Geelong"
+            },
+            {
+              "id": 4006,
+              "name": "Ballarat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Germany",
+      "states": [
+        {
+          "id": 501,
+          "name": "Bavaria",
+          "cities": [
+            {
+              "id": 5001,
+              "name": "Munich"
+            },
+            {
+              "id": 5002,
+              "name": "Nuremberg"
+            },
+            {
+              "id": 5003,
+              "name": "Augsburg"
+            }
+          ]
+        },
+        {
+          "id": 502,
+          "name": "Hesse",
+          "cities": [
+            {
+              "id": 5004,
+              "name": "Frankfurt"
+            },
+            {
+              "id": 5005,
+              "name": "Wiesbaden"
+            },
+            {
+              "id": 5006,
+              "name": "Darmstadt"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

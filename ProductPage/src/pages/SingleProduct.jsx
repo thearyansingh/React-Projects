@@ -6,12 +6,16 @@ import { useState } from "react";
 import { useEffect } from "react";
 import { CiShoppingCart } from "react-icons/ci";
 import { useNavigate } from "react-router-dom";
+import { useCart } from "../customHook/useCart";
 
 const SingleProduct = () => {
   const { id } = useParams();
   const productId = Number(id);
   const { ProductData, addToCart } = useContext(ProductContext);
   const [singleProduct, setSingleProduct] = useState([]);
+  const {cart}=useCart()
+  const cartData=Object.values(cart.items)
+
   const navigate=useNavigate()
   const productDetails = () => {
     const product = ProductData.find((data) => data.id === productId);
@@ -34,7 +38,7 @@ const SingleProduct = () => {
           Buy Fit
         </h1>
         <div className="relative">
-          <span className=" absolute left-2 px-1 rounded-full h-5 text-sm text-white bg-violet-600">{cart.length}</span>
+          <span className=" absolute left-2 px-1 rounded-full h-5 text-sm text-white bg-violet-600">{cartData.length}</span>
           <CiShoppingCart
             onClick={() => navigate("/cart")}
             style={{ width: "50px", height: "50px", color: "white" }}

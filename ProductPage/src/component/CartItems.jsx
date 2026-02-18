@@ -1,9 +1,10 @@
 import React, { useContext, useState } from "react";
 import { ProductContext } from "../Context/ProductContext";
+import { useCart } from "../customHook/useCart";
+
 
 const CartItems = ({ CartProp }) => {
-  const { increaseQuantity, decreaseQuantity, removeItem } =
-    useContext(ProductContext);
+const {increaseQuantity, decreaseQuantity, removeItem } = useCart();
   return (
     <div className="bg-white rounded-2xl p-4 sm:p-6 flex flex-col sm:flex-row gap-4 sm:gap-6 items-center sm:items-start">
       <div className="w-full sm:w-32 flex justify-center">

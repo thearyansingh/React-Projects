@@ -1,11 +1,13 @@
 import React, { useContext } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ProductContext } from '../Context/ProductContext'
+import { useCart } from '../customHook/useCart'
 
 const Product = ({propList}) => {
 
    const navigate=useNavigate()
-   const {addToCart,ProductData}=useContext(ProductContext)
+   const {ProductData}=useContext(ProductContext)
+   const{addToCart}=useCart()
 
   return (
      <div  className='flex flex-col  gap-2 cursor-pointer p-6 sm:p-10 rounded-2xl bg-[#4B2272]'>

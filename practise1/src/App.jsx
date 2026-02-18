@@ -1,30 +1,49 @@
-import React from 'react'
-import { useState } from 'react'
-const App = () => {
+import { useState } from "react";
 
-  const [counter,setcounter]=useState(0)
-  const increment=()=>{
-   setcounter((e)=>e+=1)
-  }
-  const decrement=()=>{
-  setcounter((counter)=>(counter>0?counter-=1:0))
-  }
+const App = () => {
+  const options = [
+    {id:1, label: "shoe"},
+    { id:2, label: "tshirt"},
+    { d:3, label: "banana" },
+    {id:4, label: "mango" },
+    {id:5, label: "apple"},
+    {id:6, label: "laptop"},
+    {id:7, label: "laptop"},
+    {id:8, label: "laptop"},
+
+  ];
+  const [search, setSearch] = useState("");
+  const searchFilter = options.filter((item) =>
+   item.label
+      .toLowerCase()
+      .includes(search.toLowerCase())
+  );
 
   return (
-  
-  <div className='main'>
+    <>
+      <h3>Search Dropdown</h3>
 
-    <div className='outer'>
-      <h1>Make a counter APP</h1>
-      <p>counter:{counter}</p>
-      <div className='div-btn'>
-        <button onClick={increment}>Add</button>
-        <button onClick={decrement}>Minus</button>
-      </div>
-    </div>
+      <input
+        type="text"
+        placeholder="Search by name, category, price..."
+        value={search}
+        onChange={(e) => setSearch(e.target.value)}
+        style={{
+          width: "100%",
+          padding: "8px",
+          marginBottom: "10px",
+        }}
+      />
 
-  </div>
-  )
-}
+      <select style={{ width: "100%", padding: "8px" }}>
+        {searchFilter.map((item) => (
+          <option key={item.id} value={item.label}>
+            {item.label}
+          </option>
+        ))}
+      </select>
+    </>
+  );
+};
 
-export default App
+export default App;

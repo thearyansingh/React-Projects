@@ -1,13 +1,22 @@
-import React from "react";
+import React, { useEffect } from "react";
 import Product from "../component/Product";
 import { CiShoppingCart } from "react-icons/ci";
 import { useNavigate } from "react-router-dom";
 import { useContext } from "react";
 import { ProductContext } from "../Context/ProductContext";
+import { useCart } from "../customHook/useCart";
+import { useDispatch, useSelector } from "react-redux";
+import { setItems } from "../features/cartSlice";
 
 const ProductPage = () => {
-  const { ProductData,cart} = useContext(ProductContext);
+  const { ProductData} = useContext(ProductContext);
+  const dispatch=useDispatch()
+  const {cart}=useCart()
+  const cartData=Object.values(cart.items)
   const navigate = useNavigate();
+   
+ const productData = useSelector((state) => state.allcart);
+  console.log(productData)
   
 
   return (
@@ -19,7 +28,7 @@ const ProductPage = () => {
           Buy Fit
         </h1>
         <div className="relative">
-          <span className=" absolute left-2 px-1 rounded-full h-5 text-sm text-white bg-violet-600">{cart.length}</span>
+          <span className=" absolute left-2 px-1 rounded-full h-5 text-sm text-white bg-violet-600">{cartData.length}</span>
           <CiShoppingCart
             onClick={() => navigate("/cart")}
             style={{ width: "50px", height: "50px", color: "white" }}

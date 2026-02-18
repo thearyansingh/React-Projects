@@ -4,11 +4,19 @@ import './index.css'
 import App from './App.jsx'
 import { BrowserRouter } from 'react-router-dom'
 import ProductProvider from './Context/ProductContext.jsx'
+import { CartProvider } from './Context/CartContext.jsx'
+import { Provider } from "react-redux";
+import { store } from './app/Store.js'
+
 
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>
+  <Provider store={store}>
   <ProductProvider>
-    <App/>
+<CartProvider>
+    <App />
+  </CartProvider>
   </ProductProvider>
+  </Provider>
   </BrowserRouter>,
 )
